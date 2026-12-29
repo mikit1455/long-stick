@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "longstick",
+  "version": "0.3.0",
+  "name": "The Long Stick",
+  "description": "A very long stick that takes every enchantment.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.longstick.LongStick"
+    ],
+    "client": [
+      "com.longstick.LongStickClient"
+    ]
+  },
+  "mixins": [
+    "longstick.mixins.json"
+  ],
+  "icon": "assets/longstick/icon.png",
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
